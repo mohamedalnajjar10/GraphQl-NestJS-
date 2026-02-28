@@ -1,0 +1,32 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+type User {
+  """Example field (placeholder)"""
+  id: String!
+  name: String!
+  email: String!
+  phoneNumber: String
+}
+
+type UsersResponse {
+  status: Int!
+  data: [User!]!
+  count: Int!
+}
+
+type Query {
+  getUsers: UsersResponse!
+  getUserById(id: String!): User!
+}
+
+type Mutation {
+  createUser(createUserInput: CreateUserInput!): User!
+}
+
+input CreateUserInput {
+  name: String!
+  email: String!
+  phoneNumber: String
+}
